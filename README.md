@@ -1,4 +1,8 @@
-# Video Parser / 视频解析
+# Video Parser
+
+Веб-приложение принимает ссылки на видео с разных площадок и обрабатывает их через yt-dlp. Его можно развернуть на своём сервере.
+
+`#видео` `#ytdlp` `#веб`
 
 A self-hosted web application to parse and download videos from **YouTube, Bilibili, Instagram, Twitter/X** and **1800+** other platforms. Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
